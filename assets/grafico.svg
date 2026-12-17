@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 222"><rect width="100%" height="100%" fill="#1c120a"/><text x="30" y="40" fill="#e8a06a" font-size="24" font-weight="bold">ARA 1264 · Contract scenario totals</text>
+<text x="30" y="88" fill="#f4f1ea" font-size="16">Optimistic</text><rect x="190" y="70" width="444.1" height="24" rx="8" fill="#e8a06a"/><text x="644.1" y="88" fill="#e8a06a" font-size="16">165240</text>
+<text x="30" y="132" fill="#f4f1ea" font-size="16">Base</text><rect x="190" y="114" width="476.0" height="24" rx="8" fill="#e8a06a"/><text x="676.0" y="132" fill="#e8a06a" font-size="16">177120</text>
+<text x="30" y="176" fill="#f4f1ea" font-size="16">Conservative</text><rect x="190" y="158" width="520.0" height="24" rx="8" fill="#e8a06a"/><text x="720.0" y="176" fill="#e8a06a" font-size="16">193490</text>
+</svg>
