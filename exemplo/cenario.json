@@ -1,0 +1,9 @@
+{
+  "scenario": {
+    "monthly": 8000,
+    "months": 24,
+    "escalationPct": 5,
+    "discountPct": 10,
+    "lateFeePct": 2
+  }
+}
